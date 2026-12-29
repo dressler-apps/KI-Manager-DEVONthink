@@ -1,0 +1,31 @@
+KI Manager – Lizenz
+
+Copyright (c) 2026 dressler-apps. Alle Rechte vorbehalten.
+https://dressler-apps.github.io/KI-Manager-DEVONthink/
+
+KI Manager wird kostenlos zur Verfügung gestellt.
+
+Erlaubt ist:
+  - die Nutzung, privat wie beruflich, auf beliebig vielen eigenen Rechnern;
+  - die Weitergabe an andere, sofern sie kostenlos und unverändert erfolgt
+    (vollständiges Programmpaket).
+
+Nicht erlaubt ist:
+  - KI Manager zu verkaufen, zu vermieten oder gegen Entgelt weiterzugeben;
+  - das Programm zu verändern, zu dekompilieren oder zurückzuentwickeln, soweit
+    das Gesetz oder die Lizenzen der Fremdbestandteile dies nicht gestatten.
+
+Haftung
+KI Manager wird unentgeltlich überlassen. Gehaftet wird nur für Vorsatz und grobe
+Fahrlässigkeit, nach dem Produkthaftungsgesetz sowie bei Verletzung von Leben,
+Körper oder Gesundheit. Eine darüber hinausgehende Gewährleistung oder Haftung,
+insbesondere für Datenverlust, besteht nicht.
+
+Datenschutz
+Das Programm hat kein Konto und keine Statistik. Deine Dokumente verarbeitet es auf Deinem Rechner mit Ollama.
+Ins Internet geht nur die Frage bei GitHub nach neuen Versionen. Stellst Du in der Konfiguration die Adresse eines
+anderen Rechners für Ollama ein, werden Texte und Seitenbilder dorthin geschickt.
+
+Software anderer Hersteller
+Bestandteile anderer Hersteller stehen unter ihren eigenen Lizenzen
+(THIRD-PARTY-LICENSES.txt). Diese gehen den Regelungen oben vor.

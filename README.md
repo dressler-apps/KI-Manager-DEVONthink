@@ -2,7 +2,7 @@
 
 Programm für den Mac: benennt Deine Dokumente in DEVONthink, ergänzt Metadaten und legt sie ab – mit einer KI, die vollständig auf Deinem Rechner läuft.
 
-## Download – Version 3.1 vom 29.12.2026
+## Download – Version 3.2 vom 29.12.2026
 
 **[⬇ KIManager-Mac.zip](https://github.com/dressler-apps/KI-Manager-DEVONthink/releases/latest/download/KIManager-Mac.zip)**
 
